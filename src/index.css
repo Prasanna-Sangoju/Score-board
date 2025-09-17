@@ -1,0 +1,12 @@
+:root {
+  --primary-color: pink;
+  --secondary-color: brown;
+
+}
+  * {
+
+}.flex-center{
+  display:flex;
+  justify-content:center;
+  align-items:center;
+}

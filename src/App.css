@@ -1,0 +1,26 @@
+.scoreboard-container{
+  background-color: var(--primary-color);;
+  height:200px;
+  /*display:flex;
+  justify-content:center;
+  align-items:center;*/
+}
+
+.score {
+  font-size:50px;
+}
+
+.ScoreButton{
+  padding: 20px 10px;
+  background-color: var(--secondary-color);
+  margin:10px;
+  color:white;
+  font-size: 30px;
+  border:none;
+}
+
+.ScoreButton:hover{
+  cursor:pointer;
+  background-color: black;
+}
+
